@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bvo5d0lk2a88y"]
+
+[ext_resource type="Script" uid="uid://flpuv6d103bd" path="res://scripts/pool.gd" id="1"]
+
+[node name="PoolSimulation" type="Node3D" unique_id=1172478272]
+script = ExtResource("1")

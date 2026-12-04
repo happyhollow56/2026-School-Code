@@ -1,0 +1,1 @@
+Place table.blend, cue.blend, ball.blend, and cue_ball.blend here. See the project README for dimensions, axes, origins, and pocket alignment. Placeholder models are generated if these files are not present.

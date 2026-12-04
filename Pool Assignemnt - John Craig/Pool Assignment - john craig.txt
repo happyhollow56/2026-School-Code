@@ -1,0 +1,1 @@
+It works but it doesn't look great because i generated everything with scripts other than the blender models. Most of my effort is on finals at the moment but this was good practice with blender.
